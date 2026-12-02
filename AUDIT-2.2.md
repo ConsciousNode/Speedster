@@ -1,6 +1,6 @@
 # Speedster round 2.2 audit (Kehai Interim, 2026-12-02)
 
-**Verdict: the checks hold. Kham's feel pass decides acceptance.** Message: `ROUND-2.2-MESSAGE.md`. Delivery:
+**Verdict: accepted as round 2.2.** Kham's feel pass (`delivery-2.2/FEEL-NOTES-r4.md`): "feels way better now and the fill thing when tweening is gone". Message: `ROUND-2.2-MESSAGE.md`. Delivery:
 `delivery-2.2/` (bd501e4, as delivered).
 
 | Item | Check | Result |
