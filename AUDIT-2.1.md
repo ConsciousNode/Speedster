@@ -1,6 +1,8 @@
 # Speedster round 2.1 audit (Kehai Interim, 2026-12-02)
 
-**Verdict: the Node and browser checks hold. One finding below. Kham's feel pass on his laptop decides acceptance.**
+**Verdict: accepted as round 2.1, with a small round 2.2 for four items (`ROUND-2.2-MESSAGE.md`).** Kham's feel pass
+(`delivery-2.1/FEEL-NOTES-r3.md`): snappy; the select box, Clear, New with its warning, and the eraser all work. Found:
+shape tweens drop holes, motion is offered on raw drawings, and it's unclear where the tween setting lives.
 Message: `ROUND-2.1-MESSAGE.md` (ce2f3ae). Delivery: `delivery-2.1/` (49849dd, as delivered). Scripts and
 screenshots are in `audit/r21/`.
 

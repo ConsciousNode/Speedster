@@ -18,3 +18,4 @@ The blob is a brush ring: one face with one hole. The in-between frames fill the
 The shape-tween code builds its contour from the face's outer boundary only. Round 2's page source shows
 `extractContourPoints` taking "the first filled face" outline, which leaves holes out. So shape tweens drop
 holes: a ring morphs as a disc, then snaps back to a ring on the last keyframe.
+4. "Clear works! New works *and* pops up a warning so you don't lose unsaved progress! Eraser works! Didn't try restore tho"
