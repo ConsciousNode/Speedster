@@ -1,0 +1,24 @@
+{
+  "suite": "05-audio-offline-and-sync",
+  "passed": true,
+  "sampleRate": 44100,
+  "fps": 24,
+  "eventsVerified": [
+    {
+      "sync": "event",
+      "startFrame": 12,
+      "startSample": 22050
+    },
+    {
+      "sync": "stream",
+      "startFrame": 120,
+      "startSample": 220500
+    },
+    {
+      "sync": "stream",
+      "startFrame": 216,
+      "startSample": 396900
+    }
+  ],
+  "goldenAudioSha256": "aed5ca342f7be8b3765737a3dd3462ae6baf954786803c6bdb7453390d05647d"
+}

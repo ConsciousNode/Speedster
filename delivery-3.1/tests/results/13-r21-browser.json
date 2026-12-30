@@ -1,0 +1,70 @@
+{
+  "suite": "13-r21-browser-instant-and-basics",
+  "passed": true,
+  "codeSha256": "2e5e01201d61c329cfb94732b1529eb226f10f5800a4cf82d662184bd72faf17",
+  "workerCommitEnabled": true,
+  "cpuThrottlingRate": 6,
+  "timings6xCpu": {
+    "emptyStage": {
+      "medianMs": 27.9,
+      "worstMs": 71.4,
+      "trials": [
+        71.4,
+        54.5,
+        26.7,
+        27.9,
+        23.5
+      ]
+    },
+    "stage200Strokes": {
+      "medianMs": 119.7,
+      "worstMs": 124.2,
+      "trials": [
+        119.7,
+        108.7,
+        124.2,
+        123.5,
+        110.4
+      ]
+    },
+    "wholeStageEraser200Strokes": {
+      "medianMs": 97.8,
+      "worstMs": 110.7,
+      "trials": [
+        110.7,
+        91.6,
+        97.8
+      ]
+    },
+    "pointerEventsPerSecDuringCommit": 12.3,
+    "longTasksOver100ms": 0,
+    "maxLongTaskMs": 0
+  },
+  "positiveControlPC1": {
+    "caught": true,
+    "maxLongTaskMs": 0,
+    "syncMs": 179.7
+  },
+  "basics": {
+    "afterDeleteFaces": 0,
+    "afterDeleteStrokes": 0,
+    "clearedBlank": true,
+    "minXAfterArrow": 2400,
+    "minXAfterDrag": 2200,
+    "newDocBlank": true,
+    "newModalShown": true,
+    "pressureBtnText": "Pen Pressure: no pressure from this device",
+    "savedHash": "66c29c7e6ec0d604",
+    "speedWidthBtnText": "Speed-Width (Mouse/Touch): OFF",
+    "undoClearRestored": true,
+    "wtAllDone": true,
+    "wtPlayed": true,
+    "wtTweenType": "shape"
+  },
+  "restorePrompt": {
+    "blankBeforeConfirm": true,
+    "promptHasQuestion": true,
+    "promptShown": true,
+    "restoredHash": "66c29c7e6ec0d604"
+  }
+}

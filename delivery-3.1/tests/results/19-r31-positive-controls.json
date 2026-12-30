@@ -1,0 +1,99 @@
+{
+  "suite": "19-r31-positive-controls",
+  "passed": true,
+  "codeSha256": "2e5e01201d61c329cfb94732b1529eb226f10f5800a4cf82d662184bd72faf17",
+  "totalControls": 9,
+  "caughtControls": 9,
+  "controls": [
+    {
+      "id": "PC-R3-1",
+      "desc": "Renderer block altered by 1 character in export",
+      "caught": true,
+      "caughtBy": "17-r3-browser-share-and-player.py (Check #2: block hash check)",
+      "exitCode": 1,
+      "elapsedMs": 1781,
+      "failureSummary": "AssertionError: Block hash mismatch for 05-renderer.js in 01-shapes-with-holes: 135f55df585b0fa5426486e2ed52a19b7758b1ad9f70ab0c8368594eaf20920f != ceb9333951773531f8748ee2bf7cebff24b1dfd8b158391b82fa027ef8ca5bac",
+      "mutantSha256": "f05c67a60e7fd6fa8c0523504729507a5ca46826db629468b26cc59a5b8395a8"
+    },
+    {
+      "id": "PC-R3-2",
+      "desc": "Sound scheduled 2 frames late",
+      "caught": true,
+      "caughtBy": "17-r3-browser-share-and-player.py (Check #4: sound scheduling oracle)",
+      "exitCode": 1,
+      "elapsedMs": 2371,
+      "failureSummary": "AssertionError: Sound #0 start mismatch: got 0.24999999999999997, expected 0.16666666666666666",
+      "mutantSha256": "f8e3912a16a06a0e0b8db4a7fa162decef2a7d89aef6ebee05aceb1664432ad2"
+    },
+    {
+      "id": "PC-R3-3",
+      "desc": "Round 2.2 frame-match sound code put back (misses sound across 600 ms stall)",
+      "caught": true,
+      "caughtBy": "17-r3-browser-share-and-player.py (Check #5: 600 ms stall audio test)",
+      "exitCode": 1,
+      "elapsedMs": 2968,
+      "failureSummary": "AssertionError: Sound dropped across 600ms stall: {'audioMaster': False, 'audioTimeSec': 0, 'expectedFrame': 0, 'frame': 8, 'frameDelta': 8, 'soundsScheduled': 0, 'stallMs': 600}",
+      "mutantSha256": "b481300ffbce80afdad2c2dd90c982f3bc565c531c350565af7c329d41739242"
+    },
+    {
+      "id": "PC-R3-4",
+      "desc": "Volume envelope held constant (no linearRampToValueAtTime)",
+      "caught": true,
+      "caughtBy": "17-r3-browser-share-and-player.py (Check #4: volume envelope ramp check)",
+      "exitCode": 1,
+      "elapsedMs": 2369,
+      "failureSummary": "AssertionError: Expected >=2 envelope linearRampToValueAtTime calls, got []",
+      "mutantSha256": "b2168af9e6ec4123eda7851e79abf5a38c490417fb1675cc14b58dac7bdc888c"
+    },
+    {
+      "id": "PC-R3-5",
+      "desc": "Unescaped '<' in embedded JSON",
+      "caught": true,
+      "caughtBy": "17-r3-browser-share-and-player.py (Check #7: hostile names XSS check)",
+      "exitCode": 1,
+      "elapsedMs": 2121,
+      "failureSummary": "AssertionError: Unescaped '<' found inside embedded speedster-data JSON block!",
+      "mutantSha256": "38e7f9f25021b5e7d23fa936065a6133ed067c3dae8bb273760806aced8887e9"
+    },
+    {
+      "id": "PC-R3-6",
+      "desc": "CSP policy meta tag removed from export",
+      "caught": true,
+      "caughtBy": "17-r3-browser-share-and-player.py (Check #6: offline & CSP check)",
+      "exitCode": 1,
+      "elapsedMs": 2342,
+      "failureSummary": "AssertionError: CSP did not block fetch: {'blocked': True, 'cspViolated': False, 'err': 'TypeError: Failed to fetch'}",
+      "mutantSha256": "b0348a63a6c124632a6a796f4f02f233e4b762df25fd3a68dd1adbe4f5d60736"
+    },
+    {
+      "id": "PC-R3-7",
+      "desc": "Timestamp injected into export HTML",
+      "caught": true,
+      "caughtBy": "17-r3-browser-share-and-player.py (Check #8: round-trip byte-identical export)",
+      "exitCode": 1,
+      "elapsedMs": 2259,
+      "failureSummary": "AssertionError: Round-trip export was not byte-identical!",
+      "mutantSha256": "617bb07365432e12a0d29a821400332bb914d8ba079425b29bd6c5e3ebdf256a"
+    },
+    {
+      "id": "PC-R3-8",
+      "desc": "Open executing the file's scripts",
+      "caught": true,
+      "caughtBy": "17-r3-browser-share-and-player.py (Check #9: hostile file Open check)",
+      "exitCode": 1,
+      "elapsedMs": 2216,
+      "failureSummary": "AssertionError: Hostile file ran script: {'expectedPrunedHash': '40628dc39287b3aa', 'hostileHit1': 999, 'hostileHit2': 888, 'noSideEffects': True, 'nonSpeedsterErr': 'This HTML file is not a Speedster cartoon.', 'reopenedHash': '40628dc3928",
+      "mutantSha256": "57385baae94f63f290442e1328cb3d77e65bc07a4d9d6155c2d1b5ff1b0ad26b"
+    },
+    {
+      "id": "PC-R3-9",
+      "desc": "Symbol only used inside another symbol dropped as unused",
+      "caught": true,
+      "caughtBy": "16-r3-export-core-and-controls.js (Test #2: reachability pruning check)",
+      "exitCode": 1,
+      "elapsedMs": 336,
+      "failureSummary": "code: 'ERR_ASSERTION',",
+      "mutantSha256": "f14b0fc510dda11a35e0a2520c58fb38336e03fafb5149836201221de41f47f5"
+    }
+  ]
+}

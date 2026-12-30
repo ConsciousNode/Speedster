@@ -1,0 +1,10 @@
+{
+  "suite": "02-document-and-cubic-conversion",
+  "passed": true,
+  "cubicToleranceTwips": 2,
+  "cubicSamplesTested": 60,
+  "cubicMaxMeasuredErrorTwips": 1.2819,
+  "totalQuadsProduced": 744,
+  "roundTripBytes": 3698,
+  "goldenHash": "052faed957d6b6c4448ea12eb2f12854a180a7d2842243e3193289f6c0474f40"
+}

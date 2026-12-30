@@ -1,0 +1,13 @@
+{
+  "suite": "07-reference-rasteriser-goldens",
+  "passed": true,
+  "scene1Hash": "fc2f9979f9d3bf6111e31dea3911b1600a7a259526e20132631f908fd12f5173",
+  "scene1Size": "160x120",
+  "scene2MaskedHash": "d39b1264e4424e9745105810b98999ae21facba6fa18a681e182ebd3646b8b44",
+  "scene2Size": "120x120",
+  "predeclaredCanvas2DTolerance": {
+    "maxChannelDiffOnAAEdges": 24,
+    "minMatchingPixelsPercent": 98,
+    "maxMaskedOutLeakPixels": 0
+  }
+}

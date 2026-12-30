@@ -1,0 +1,8 @@
+{
+  "suite": "14-r22-shape-tween-holes",
+  "passed": true,
+  "codeSha256": "2e5e01201d61c329cfb94732b1529eb226f10f5800a4cf82d662184bd72faf17",
+  "ringFramesChecked": 8,
+  "mismatchedHoleOracleVerified": true,
+  "positiveControlPC5Caught": true
+}

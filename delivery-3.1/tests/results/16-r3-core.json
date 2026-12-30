@@ -1,0 +1,16 @@
+{
+  "suite": "16-r3-export-core-and-controls",
+  "passed": true,
+  "stereoWavFrames": 22050,
+  "legacyStereoRepairedSec": 0.5,
+  "rejectedBadBitmapUrlsCount": 6,
+  "studioCspPresent": true,
+  "clipClockFrameRemoved": true,
+  "studioBlockHashes": {
+    "01-math.js": "5c5143bf78b2f7a6476a48b3bad575a6b423074cfcea23ebf58704d334859d43",
+    "03a-document-read.js": "96349d2bacf91a1654a6db6ac782bdc72cebc66872c59d5edcae256fe638555f",
+    "04-tween-and-audio.js": "eac0c3581bb32c3a0968357c6b3da55a8819561d0a7f73cbe364172090711214",
+    "05-renderer.js": "ceb9333951773531f8748ee2bf7cebff24b1dfd8b158391b82fa027ef8ca5bac",
+    "06-playback-engine.js": "1d177be2b867e4083029c3ef74b8e32411559554285d755e111c3390651b4841"
+  }
+}

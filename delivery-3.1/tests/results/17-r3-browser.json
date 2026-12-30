@@ -1,0 +1,181 @@
+{
+  "suite": "17-r3-browser-share-and-player",
+  "passed": true,
+  "codeSha256": "2e5e01201d61c329cfb94732b1529eb226f10f5800a4cf82d662184bd72faf17",
+  "fixtures": {
+    "01-shapes-with-holes": {
+      "frames": 8,
+      "parityMismatches": 0,
+      "bytes": 104795,
+      "sha256": "c44645b05a10035c2e74e8bbfc2a2f9217b208d4c652db1611cc0770dea22f85"
+    },
+    "02-motion-tween-easing": {
+      "frames": 10,
+      "parityMismatches": 0,
+      "bytes": 105546,
+      "sha256": "8eb36101415b193b94accdfe9f3d6eb3612430654d7b7a822b149aad7d1b2c34"
+    },
+    "03-shape-tween-hole": {
+      "frames": 10,
+      "parityMismatches": 0,
+      "bytes": 105916,
+      "sha256": "077626fcad634fb47c975bee880f3d5cb545dba839dbd09477048681a7aaecae"
+    },
+    "04-mask-layer": {
+      "frames": 6,
+      "parityMismatches": 0,
+      "bytes": 104919,
+      "sha256": "bc4cf26bfb1e1a1ad0ed852a0a696e920850a84e839c7c81a6abf3c57e69f364"
+    },
+    "05-motion-guide": {
+      "frames": 10,
+      "parityMismatches": 0,
+      "bytes": 105966,
+      "sha256": "31ea96a75a6820e7cf53eabd640199496118a507ee89cb8a6134508209e89ef5"
+    },
+    "06-nested-symbols": {
+      "frames": 10,
+      "parityMismatches": 0,
+      "bytes": 108054,
+      "sha256": "5b4c0d1dbdef4698a4bf9941c8678c3c5812f729ec05c6f53b62618cf63dc6ef"
+    },
+    "07-bitmap-and-gradients": {
+      "frames": 6,
+      "parityMismatches": 0,
+      "bytes": 105757,
+      "sha256": "df835c261ba5e7af42402491a6233793904919faae77ead1ae4a1cac67024187"
+    },
+    "08-stream-sound": {
+      "frames": 24,
+      "parityMismatches": 0,
+      "bytes": 164269,
+      "sha256": "1d505bf9720cba7bb75b34b912f273ab72b14611112d85a5e38f4ee7326c6bd0"
+    },
+    "09-event-sound-envelope": {
+      "frames": 24,
+      "parityMismatches": 0,
+      "bytes": 164348,
+      "sha256": "50643b0cf53711649a161195219d2d44b76aaf2b1e35a6268233a18eae6d0b4e"
+    },
+    "10-stereo-wav": {
+      "frames": 24,
+      "parityMismatches": 0,
+      "bytes": 198994,
+      "sha256": "4ce607c316d1812abf04948322eb2e456d6834bc63e53dfa15ef225e9f600cae"
+    },
+    "11-all-features": {
+      "frames": 16,
+      "parityMismatches": 0,
+      "bytes": 272166,
+      "sha256": "1a80ed71069c36f30c40f99b802fd8210220b842d7c767708945b7e9a8cb52bd"
+    }
+  },
+  "checks": {
+    "blockHashesMatch": true,
+    "frameParity": {
+      "fixtures": 11,
+      "totalFrames": 148,
+      "mismatchedFrames": 0
+    },
+    "offlineAndCsp": {
+      "blocked": true,
+      "cspViolated": true,
+      "err": "TypeError: Failed to fetch"
+    },
+    "soundSchedule": {
+      "eventsMatched": 4,
+      "maxStartErrSec": 0.0,
+      "maxDurErrSec": 0.0,
+      "envelopeRamps": 2
+    },
+    "stall600ms": {
+      "audioMaster": true,
+      "audioTimeSec": 0.6820861678004535,
+      "expectedFrame": 16,
+      "frame": 16,
+      "frameDelta": 0,
+      "soundsScheduled": 1,
+      "stallMs": 600
+    },
+    "realPlayback": {
+      "elapsedRunSec": 5.57,
+      "frameAfter5s": 125,
+      "controlsFaded": true,
+      "pauseResumeOk": true,
+      "stopAndPlayAgainOk": true,
+      "loopOk": true,
+      "badAudioNoticeAndPlayOk": true
+    },
+    "hostileNames": {
+      "xssExecuted": false,
+      "verbatimRoundTrip": true
+    },
+    "roundTripAndHostileAndNoSideEffects": {
+      "roundTripByteIdentical": true,
+      "hostileFileBlocked": true,
+      "noSideEffects": true,
+      "shareModalOk": true
+    },
+    "screens": {
+      "combinationsVerified": 6,
+      "screenshotsSaved": 18,
+      "details": [
+        {
+          "viewport": "360x740",
+          "dpr": 1,
+          "canvasBacking": [
+            336,
+            235
+          ],
+          "allClean": true
+        },
+        {
+          "viewport": "360x740",
+          "dpr": 3,
+          "canvasBacking": [
+            1008,
+            705
+          ],
+          "allClean": true
+        },
+        {
+          "viewport": "740x360",
+          "dpr": 1,
+          "canvasBacking": [
+            348,
+            244
+          ],
+          "allClean": true
+        },
+        {
+          "viewport": "740x360",
+          "dpr": 3,
+          "canvasBacking": [
+            1044,
+            732
+          ],
+          "allClean": true
+        },
+        {
+          "viewport": "1280x800",
+          "dpr": 1,
+          "canvasBacking": [
+            977,
+            684
+          ],
+          "allClean": true
+        },
+        {
+          "viewport": "1280x800",
+          "dpr": 3,
+          "canvasBacking": [
+            2931,
+            2052
+          ],
+          "allClean": true
+        }
+      ]
+    }
+  },
+  "emptyPlayerBytes": 103916
+}

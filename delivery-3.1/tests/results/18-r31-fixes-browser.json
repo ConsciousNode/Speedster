@@ -1,0 +1,43 @@
+{
+  "suite": "18-r31-fixes-browser",
+  "passed": true,
+  "codeSha256": "2e5e01201d61c329cfb94732b1529eb226f10f5800a4cf82d662184bd72faf17",
+  "checks": {
+    "clipStageParity": {
+      "framesCompared": 24,
+      "mismatchedFrames": 0,
+      "casesVerified": [
+        "arrive_f5",
+        "carry_across_kf8",
+        "gap_kf6_restart_kf12",
+        "nested_clip_in_symbol"
+      ]
+    },
+    "studioCspAndHttpBitmapRejection": {
+      "workerEnabledOnFileUrl": true,
+      "cspBlockedFetch": true,
+      "httpRequestsObserved": 0,
+      "jsonErrorShown": "Load failed: Loaded document failed validation: Picture \"tracker.png\" must use an embedded data:image/ URL",
+      "htmlErrorShown": "Load failed: Loaded cartoon failed validation: Picture \"tracker.png\" must use an embedded data:image/ URL"
+    },
+    "failedExportDisablesButtons": {
+      "downloadsAfterErrClick": 0,
+      "saveDisabledErr": true,
+      "saveDisabledOk": false,
+      "sendDisabledErr": true,
+      "sendDisabledOk": false,
+      "sizeTextErr": "Error: Cannot export invalid document: Stage dimensions must be integer twips",
+      "sizeTextOk": "101.5 KB (103,924 bytes)"
+    },
+    "spaceOnFocusedButton": {
+      "afterMuteSpace": {
+        "muted": true,
+        "playing": true
+      },
+      "afterBodySpace": {
+        "muted": true,
+        "playing": false
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "suite": "10-r2-strokes-and-mutants",
+  "passed": true,
+  "mouseFresh4000pxs": {
+    "baseWidthTwips": 160,
+    "minWidthTwips": 155,
+    "maxWidthTwips": 160,
+    "filledRegions": 1,
+    "holes": 0,
+    "areaErrorPct": 0.033
+  },
+  "speedWidth4000pxs": {
+    "maxAdjacentHalfWidthRatio": 1.12,
+    "narrowestCrossSectionTwips": 80,
+    "filledRegions": 1
+  },
+  "zigzag150": {
+    "filledRegions": 1,
+    "holes": 0
+  },
+  "pencilContinuous": {
+    "smoothSegments": 38,
+    "inkSegments": 36
+  },
+  "mutants": [
+    {
+      "id": "R2-1",
+      "name": "Shared timestamps reproduce beads",
+      "killed": true
+    },
+    {
+      "id": "R2-2",
+      "name": "Mouse default left at full speed-width",
+      "killed": true
+    },
+    {
+      "id": "R2-3",
+      "name": "Width without smoothing fails ratio test",
+      "killed": true
+    },
+    {
+      "id": "R2-4",
+      "name": "Raw self-intersecting rail ring on 150° zig-zag",
+      "killed": true
+    },
+    {
+      "id": "R2-5",
+      "name": "Stamp-only brush fails connectedness",
+      "killed": true
+    }
+  ]
+}
