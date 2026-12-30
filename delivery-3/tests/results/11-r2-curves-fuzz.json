@@ -1,0 +1,25 @@
+{
+  "suite": "11-r2-curves-and-curved-fuzz",
+  "passed": true,
+  "curveSurvivesMerge": {
+    "preMergeEdges": 4,
+    "postMergeEdges": 10,
+    "nativeQuadEdgesAfterMerge": 4,
+    "splitFilledFaces": 2,
+    "chordFlatteningMutantCaught": true
+  },
+  "curvedFuzz": {
+    "seeds": 200,
+    "opsPerSeed": 24,
+    "totalOps": 4800,
+    "failedInvariantSeeds": 0,
+    "maxVerticesObserved": 363,
+    "totalNativeQuadEdgesPreserved": 10844,
+    "totalHonestFallbacks": 517,
+    "seedsWithFallbacks": 168,
+    "fallbackReasons": {
+      "curved-near-tangent-grazing": 497,
+      "micro-curve-cusp": 20
+    }
+  }
+}

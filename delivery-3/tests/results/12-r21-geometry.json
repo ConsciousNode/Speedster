@@ -1,0 +1,54 @@
+{
+  "suite": "12-r21-brush-fuzz-and-loops",
+  "passed": true,
+  "codeSha256": "57632bf09371baf49ee8e698d40e498571f14c4500e52ca64c4b048e0b9d4323",
+  "brushFuzz": {
+    "seed": 12345,
+    "strokes": 300,
+    "badFaces": 0,
+    "badInvariants": 0,
+    "totalHoles": 51,
+    "histogram": {
+      "1f/0h": 256,
+      "1f/1h": 39,
+      "1f/3h": 2,
+      "1f/2h": 3
+    }
+  },
+  "exactV": {
+    "faces": 1,
+    "holes": 0,
+    "centrelineGaps": 0
+  },
+  "closedLoops": {
+    "circle": {
+      "expected": "1f/1h",
+      "actual": "1f/1h"
+    },
+    "figureEight": {
+      "expected": "1f/2h",
+      "actual": "1f/2h"
+    },
+    "selfCrossingSpiral": {
+      "expected": "1f/2h",
+      "actual": "1f/2h"
+    }
+  },
+  "positiveControls": [
+    {
+      "id": "PC-2",
+      "name": "Ring that loses its hole",
+      "caught": true
+    },
+    {
+      "id": "PC-3",
+      "name": "Union that drops one capsule",
+      "caught": true
+    },
+    {
+      "id": "PC-4",
+      "name": "Delete leaves selection stroke behind",
+      "caught": true
+    }
+  ]
+}

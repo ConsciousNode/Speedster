@@ -1,0 +1,27 @@
+#!/usr/bin/env sh
+set -eu
+
+SCRIPT_DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+cd "$SCRIPT_DIR"
+
+echo "=== Running Speedster Round 3 Test Suites (17 suites) ==="
+rm -f ../results.jsonl
+node 01-security-and-determinism.js
+node 02-document-and-cubic-conversion.js
+node 03-planar-map-invariants.js
+node 04-tween-oracle-and-clock.js
+node 05-audio-offline-and-sync.js
+node 06-undo-redo-fuzz.js
+node 07-reference-rasteriser-goldens.js
+node 08-mutants.js
+node 10-r2-strokes-and-mutants.js
+node 11-r2-curves-and-curved-fuzz.js
+node 12-r21-brush-fuzz-and-loops.js
+node 14-r22-shape-tween-holes.js
+node 16-r3-export-core-and-controls.js
+python3 09-browser-feel-and-integration.py
+python3 13-r21-browser-instant-and-basics.py
+python3 15-r22-browser-fixes.py
+python3 17-r3-browser-share-and-player.py
+node generate-report.js
+echo "=== ALL 17 SUITES PASSED ==="

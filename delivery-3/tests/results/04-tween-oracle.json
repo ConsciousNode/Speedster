@@ -1,0 +1,16 @@
+{
+  "suite": "04-tween-oracle-and-clock",
+  "passed": true,
+  "independence": {
+    "oracleUniqueIds": 135,
+    "appUniqueIds": 346,
+    "sharedIds": 25,
+    "jaccardSimilarity": 0.0548,
+    "independent": true
+  },
+  "pairsTested": 20,
+  "framesChecked": 260,
+  "maxMatrixDiffFixed16": 0,
+  "maxColorDiff": 0,
+  "accumulatorFrameAfter1000msAt24fps": 24
+}

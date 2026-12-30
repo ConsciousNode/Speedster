@@ -1,0 +1,23 @@
+{
+  "suite": "15-r22-browser-fixes",
+  "passed": true,
+  "codeSha256": "57632bf09371baf49ee8e698d40e498571f14c4500e52ca64c4b048e0b9d4323",
+  "details": {
+    "clickResults": {
+      "corner": 1,
+      "on-line": 1,
+      "on-line+1": 1
+    },
+    "facesAfterClickDelete": 0,
+    "kf0InstCount": 1,
+    "kf9InstCount": 1,
+    "motionWarnShown": true,
+    "motionWarnText": "Motion tweens move symbols/objects, not raw drawings. Use Shape for drawings, or convert this drawing to a Symbol.Switch to ShapeConvert to Symbol",
+    "ringCenterEmptyAll10Frames": true,
+    "ringRimFilledAll10Frames": true,
+    "tweenHighlighted": true,
+    "tweenPointerShown": true,
+    "tweenTitleMentionsStart": true,
+    "warnGoneAfterConvert": true
+  }
+}

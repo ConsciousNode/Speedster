@@ -1,0 +1,61 @@
+{
+  "suite": "16-r3-export-core-and-controls",
+  "passed": true,
+  "stereoWavFrames": 22050,
+  "legacyStereoRepairedSec": 0.5,
+  "studioBlockHashes": {
+    "01-math.js": "5c5143bf78b2f7a6476a48b3bad575a6b423074cfcea23ebf58704d334859d43",
+    "03a-document-read.js": "d2da33015f77f37cc9ddcd0ee90c96dc6181c785fcf0f6d0a5f27246512df9d4",
+    "04-tween-and-audio.js": "eac0c3581bb32c3a0968357c6b3da55a8819561d0a7f73cbe364172090711214",
+    "05-renderer.js": "a34b227dd9cacfacde2841540518b6f949fea851c34a5c8967e219edcc3f8e7c",
+    "06-playback-engine.js": "1d177be2b867e4083029c3ef74b8e32411559554285d755e111c3390651b4841"
+  },
+  "positiveControlsCount": 9,
+  "positiveControls": [
+    {
+      "id": "PC-R3-1",
+      "desc": "Renderer block altered by 1 character",
+      "caught": true
+    },
+    {
+      "id": "PC-R3-2",
+      "desc": "Sound scheduled 2 frames late",
+      "caught": true
+    },
+    {
+      "id": "PC-R3-3",
+      "desc": "Round 2.2 frame-match audio code put back",
+      "caught": true
+    },
+    {
+      "id": "PC-R3-4",
+      "desc": "Volume envelope held constant",
+      "caught": true
+    },
+    {
+      "id": "PC-R3-5",
+      "desc": "Unescaped < in embedded JSON",
+      "caught": true
+    },
+    {
+      "id": "PC-R3-6",
+      "desc": "CSP policy meta tag removed",
+      "caught": true
+    },
+    {
+      "id": "PC-R3-7",
+      "desc": "Timestamp in export breaks determinism",
+      "caught": true
+    },
+    {
+      "id": "PC-R3-8",
+      "desc": "Open executing file scripts",
+      "caught": true
+    },
+    {
+      "id": "PC-R3-9",
+      "desc": "Nested-only symbol dropped as unused",
+      "caught": true
+    }
+  ]
+}

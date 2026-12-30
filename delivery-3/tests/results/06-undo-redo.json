@@ -1,0 +1,7 @@
+{
+  "suite": "06-undo-redo-fuzz",
+  "passed": true,
+  "committedSteps": 36,
+  "originalHash": "8c4f77e16e41b7e5",
+  "finalHash": "1332c8eb7977c0dc"
+}
